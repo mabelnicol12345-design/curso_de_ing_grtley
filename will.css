@@ -1,0 +1,694 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul-oscuro: #0b284e;
+    --azul: #145da0;
+    --celeste: #eaf4ff;
+    --amarillo: #ffc107;
+    --blanco: #ffffff;
+    --gris: #f4f6f9;
+    --texto: #263445;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--gris);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+.contenedor {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+.seccion {
+    padding: 4rem 0;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.titulo h2 {
+    color: var(--azul-oscuro);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.titulo p {
+    color: #526172;
+}
+
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    padding: 0.8em 1.3em;
+    border-radius: 6px;
+    background-color: var(--azul);
+    color: var(--blanco);
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.boton:hover {
+    background-color: var(--azul-oscuro);
+    transform: translateY(-2px);
+}
+
+.amarillo {
+    background-color: var(--amarillo);
+    color: var(--azul-oscuro);
+}
+
+.amarillo:hover {
+    background-color: #e8ad00;
+}
+
+.transparente {
+    background-color: transparent;
+    border: 2px solid var(--blanco);
+    color: var(--blanco);
+}
+
+.transparente:hover {
+    background-color: var(--blanco);
+    color: var(--azul-oscuro);
+}
+
+
+/* ENCABEZADO - FLEXBOX */
+
+.encabezado {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    padding: 1rem 0;
+}
+
+.barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+.logo h2 {
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+
+.logo span {
+    color: var(--amarillo);
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+}
+
+
+/* MENÚ - FLEXBOX */
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.menu a {
+    color: var(--blanco);
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--amarillo);
+}
+
+
+/* BANNER PRINCIPAL - FLEXBOX */
+
+.banner {
+    background: linear-gradient(
+        120deg,
+        #0b284e,
+        #145da0
+    );
+    color: var(--blanco);
+    padding: 4rem 0;
+}
+
+.banner-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.5rem;
+}
+
+.banner-texto {
+    flex: 1;
+    min-width: 0;
+}
+
+.banner-imagen {
+    flex: 1;
+    min-width: 0;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--amarillo);
+    font-weight: bold;
+    letter-spacing: 0.15em;
+    margin-bottom: 1rem;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.banner h2 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.banner p {
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+.banner-imagen img {
+    height: 350px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 10px 30px #00000030;
+}
+
+
+/* DISTRIBUCIÓN DE BOTONES - FLEXBOX */
+
+.botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+
+/* CARRERAS PROFESIONALES - CSS GRID */
+
+.carreras-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.tarjeta {
+    background-color: var(--blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #00000020;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.tarjeta-contenido {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1rem;
+}
+
+.tarjeta h3 {
+    color: var(--azul-oscuro);
+    font-size: 1.25rem;
+}
+
+.tarjeta p {
+    font-size: 0.95rem;
+    min-height: 5.5rem;
+}
+
+.tarjeta details {
+    margin-top: auto;
+}
+
+.tarjeta summary {
+    display: block;
+    list-style: none;
+}
+
+.tarjeta summary::-webkit-details-marker {
+    display: none;
+}
+
+.campo-laboral {
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: var(--celeste);
+    border-radius: 6px;
+}
+
+.campo-laboral h4 {
+    color: var(--azul-oscuro);
+    margin-bottom: 0.5rem;
+}
+
+.campo-laboral ul {
+    padding-left: 1.2rem;
+}
+
+.campo-laboral li {
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+}
+
+
+/* BENEFICIOS - CSS GRID */
+
+.beneficios {
+    background-color: var(--celeste);
+}
+
+.beneficios-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.2rem;
+}
+
+.beneficio {
+    background-color: var(--blanco);
+    text-align: center;
+    padding: 2rem 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0000000d;
+    border-bottom: 4px solid var(--azul);
+}
+
+.icono {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.beneficio h3 {
+    color: var(--azul-oscuro);
+    margin-bottom: 0.7rem;
+    font-size: 1.1rem;
+}
+
+.beneficio p {
+    font-size: 0.9rem;
+}
+
+
+/* REQUISITOS - FLEXBOX */
+
+.requisitos-flex {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.requisitos-imagen {
+    flex: 1;
+    min-width: 0;
+}
+
+.requisitos-imagen img {
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.requisitos-texto {
+    flex: 1;
+    min-width: 0;
+}
+
+.requisitos-texto h2 {
+    font-size: 2rem;
+    color: var(--azul-oscuro);
+    margin-bottom: 1rem;
+}
+
+.lista-requisitos {
+    list-style: none;
+    margin: 1.5rem 0;
+}
+
+.lista-requisitos li {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #d5dce5;
+}
+
+.lista-requisitos li::before {
+    content: "✓";
+    color: #168347;
+    font-weight: bold;
+    margin-right: 0.7rem;
+}
+
+
+/* CONTACTO - CSS GRID */
+
+.contacto {
+    background-color: var(--celeste);
+}
+
+.contacto-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.datos-contacto {
+    background-color: var(--blanco);
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.datos-contacto h3 {
+    color: var(--azul-oscuro);
+    margin-bottom: 1rem;
+}
+
+.datos-contacto p {
+    margin-bottom: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.mapa {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    border: none;
+}
+
+
+/* REDES SOCIALES - FLEXBOX */
+
+.redes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.redes a {
+    background-color: var(--azul);
+    color: var(--blanco);
+    padding: 0.6em 1.1em;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    background-color: var(--amarillo);
+    color: var(--azul-oscuro);
+}
+
+
+/* PIE DE PÁGINA - FLEXBOX */
+
+.footer {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    padding-top: 2rem;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.footer h3 {
+    color: var(--amarillo);
+    margin-bottom: 0.5rem;
+}
+
+.derechos {
+    text-align: center;
+    background-color: #071c37;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+
+/* =========================================
+   MEDIA QUERIES - DISEÑO RESPONSIVO
+   ========================================= */
+
+
+/* COMPUTADORA: 1024 PX EN ADELANTE */
+
+@media (min-width: 1024px) {
+
+    .menu {
+        flex-direction: row;
+    }
+
+    .carreras-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .beneficios-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+}
+
+
+/* TABLET: 768 PX HASTA 1023 PX */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .barra {
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    .menu a {
+        font-size: 0.85rem;
+    }
+
+    .banner h1 {
+        font-size: 2.2rem;
+    }
+
+    .banner-flex {
+        gap: 1.5rem;
+    }
+
+    .banner-imagen img {
+        height: 300px;
+        width: 250px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .carreras-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .beneficios-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .requisitos-flex {
+        gap: 1.5rem;
+    }
+
+    .contacto-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* CELULAR: MENOR A 768 PX
+   INCLUYE LA RESOLUCIÓN DE 375 PX */
+
+@media (max-width: 767px) {
+
+    .contenedor {
+        width: 90%;
+    }
+
+    .seccion {
+        padding: 2.5rem 0;
+    }
+
+    .barra {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu {
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+    }
+
+    .menu a {
+        width: 100%;
+        padding: 0.7rem;
+        border-bottom: 1px solid #ffffff25;
+    }
+
+    .barra > .boton {
+        width: 100%;
+    }
+
+    .banner {
+        padding: 2.5rem 0;
+    }
+
+    .banner-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner h1 {
+        font-size: 2rem;
+    }
+
+    .banner h2 {
+        font-size: 1.2rem;
+    }
+
+    .banner-imagen {
+        width: 100%;
+    }
+
+    .banner-imagen img {
+        height: 240px;
+    }
+
+    .botones {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .boton {
+        width: 100%;
+    }
+
+    .titulo h2 {
+        font-size: 1.6rem;
+    }
+
+    .carreras-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta p {
+        min-height: auto;
+    }
+
+    .beneficios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .requisitos-flex {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .requisitos-imagen {
+        width: 100%;
+    }
+
+    .requisitos-imagen img {
+        height: 230px;
+    }
+
+    .requisitos-texto h2 {
+        font-size: 1.6rem;
+    }
+
+    .contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .datos-contacto {
+        padding: 1.2rem;
+    }
+
+    .mapa iframe {
+        min-height: 280px;
+    }
+
+    .footer-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .redes {
+        justify-content: center;
+    }
+
+}
+.banner .banner-imagen .cuadro-logo img {
+    width: 65%;
+    height: 65%;
+    object-fit: contain;      
+    border: none;
+    border-radius: 20;
+    box-shadow: none;
