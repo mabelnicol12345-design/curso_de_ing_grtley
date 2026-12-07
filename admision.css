@@ -1,0 +1,132 @@
+/* ===== Variables y base ===== */
+:root {
+  --azul: #12386b;
+  --azul-osc: #0c2748;
+  --acento: #f5a623;
+  --gris: #f2f5fa;
+  --texto: #1f2937;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 100%; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: var(--texto); line-height: 1.6; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+.contenedor { width: 100%; max-width: 70rem; margin: 0 auto; padding: 0 1.25rem; }
+
+/* ===== Botones ===== */
+.btn {
+  display: inline-block; padding: .75em 1.5em; border-radius: 2em;
+  font-weight: 700; cursor: pointer; border: 2px solid transparent;
+  background: var(--azul); color: #fff; transition: transform .2s, background .2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn--acento { background: var(--acento); color: #1b1b1b; }
+.btn--borde { border-color: #fff; background: transparent; color: #fff; }
+.btn--sm { padding: .45em 1.1em; font-size: .9rem; }
+
+/* ===== A. Header (Flexbox) ===== */
+.header { background: var(--azul-osc); color: #fff; position: sticky; top: 0; z-index: 10; }
+.header__fila { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: .75rem; padding-bottom: .75rem; }
+.logo { display: flex; align-items: center; gap: .6rem; }
+.logo__marca { background: var(--acento); color: #111; font-weight: 800; padding: .4em .6em; border-radius: .4em; }
+.logo__texto { font-weight: 800; font-size: 1.3rem; line-height: 1.1; }
+.logo__texto small { display: block; font-size: .7rem; letter-spacing: .1em; color: var(--acento); }
+
+.nav { display: flex; align-items: center; gap: 1.5rem; }
+.nav__lista { display: flex; gap: 1.25rem; }
+.nav__lista a { padding: .3em 0; border-bottom: 2px solid transparent; }
+.nav__lista a:hover { border-color: var(--acento); }
+
+.menu-toggle, .menu-btn { display: none; }
+
+/* ===== B. Banner ===== */
+.banner { background: linear-gradient(135deg, var(--azul), var(--azul-osc)); color: #fff; padding: 3.5rem 0; }
+.banner__fila { display: flex; align-items: center; gap: 2.5rem; }
+.banner__texto, .banner__imagen { flex: 1; }
+.banner h1 { font-size: 2.4rem; line-height: 1.2; }
+.banner h2 { color: var(--acento); font-size: 1.4rem; margin: .5rem 0 1rem; }
+.banner__botones { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+.banner__imagen img { width: 100%; height: 20rem; object-fit: cover; border-radius: 1rem; box-shadow: 0 .6rem 1.5rem rgba(0,0,0,.4); }
+
+/* ===== Secciones ===== */
+.seccion { padding: 3.5rem 0; }
+.seccion--gris { background: var(--gris); }
+.titulo { text-align: center; color: var(--azul); font-size: 1.9rem; margin-bottom: 2rem; }
+.titulo::after { content: ""; display: block; width: 4rem; height: .25rem; background: var(--acento); margin: .5rem auto 0; border-radius: 2px; }
+
+/* ===== C. Carreras (CSS Grid) ===== */
+.grid-carreras { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.tarjeta { background: #fff; border-radius: 1rem; overflow: hidden; box-shadow: 0 .25rem 1rem rgba(0,0,0,.12); display: flex; flex-direction: column; }
+.tarjeta img { width: 100%; height: 11rem; object-fit: cover; }
+.tarjeta__cuerpo { padding: 1.2rem; display: flex; flex-direction: column; gap: .7rem; flex: 1; }
+.tarjeta h3 { color: var(--azul); font-size: 1.15rem; }
+.tarjeta summary { list-style: none; width: fit-content; }
+.tarjeta summary::-webkit-details-marker { display: none; }
+.campo { margin-top: .8rem; padding: .8rem; background: var(--gris); border-left: .25rem solid var(--acento); border-radius: .4rem; font-size: .92rem; }
+
+/* ===== D. Beneficios ===== */
+.grid-beneficios { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+.beneficio { background: #fff; padding: 1.5rem 1.2rem; border-radius: 1rem; text-align: center; box-shadow: 0 .25rem 1rem rgba(0,0,0,.08); }
+.beneficio h3 { color: var(--azul); margin: .5rem 0; }
+.icono { font-size: 2.4rem; }
+
+/* ===== E. Requisitos ===== */
+.requisitos { max-width: 48rem; text-align: center; }
+.requisitos__lista { text-align: left; margin-bottom: 2rem; }
+.requisitos__lista li { padding: .8rem 1rem .8rem 2.8rem; margin-bottom: .6rem; background: var(--gris); border-radius: .6rem; position: relative; }
+.requisitos__lista li::before { content: "✔"; position: absolute; left: 1rem; color: #1a9a4a; font-weight: 800; }
+
+/* ===== F. Contacto ===== */
+.contacto { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+.contacto__datos p { margin-bottom: .9rem; }
+.contacto__datos a:hover { text-decoration: underline; }
+.contacto__mapa iframe { width: 100%; height: 18rem; border: 0; border-radius: 1rem; }
+.redes { display: flex; flex-wrap: wrap; gap: .6rem; }
+.redes a { background: var(--azul); color: #fff; padding: .35em 1em; border-radius: 2em; font-size: .9rem; }
+.redes a:hover { background: var(--acento); color: #111; }
+
+/* ===== G. Footer ===== */
+.footer { background: var(--azul-osc); color: #fff; padding-top: 2rem; }
+.footer__fila { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+.footer__copy { text-align: center; padding: 1.2rem; margin-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.2); font-size: .9rem; }
+
+/* ===== Media Queries ===== */
+
+/* Tablet (~768 px): menú compacto y tarjetas en 2 columnas */
+@media (max-width: 1023px) {
+  .nav { gap: .8rem; }
+  .nav__lista { gap: .7rem; font-size: .85rem; }
+  .btn { padding: .6em 1.1em; font-size: .9rem; }
+  .logo__texto { font-size: 1.1rem; }
+  .banner h1 { font-size: 2rem; }
+  .grid-carreras { grid-template-columns: repeat(2, 1fr); }
+  .grid-beneficios { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Celular (~375 px): una columna, menú vertical */
+@media (max-width: 640px) {
+  .menu-btn { display: block; font-size: 1.8rem; cursor: pointer; padding: 0 .4rem; }
+  .nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; align-items: stretch; background: var(--azul-osc);
+    padding: 1rem 1.25rem 1.5rem; gap: 1rem;
+  }
+  .menu-toggle:checked ~ .nav { display: flex; }
+  .nav__lista { flex-direction: column; gap: 0; font-size: 1rem; }
+  .nav__lista a { display: block; padding: .8rem 0; border-bottom: 1px solid rgba(255,255,255,.15); }
+  .nav .btn { text-align: center; }
+
+  .banner { padding: 2rem 0; }
+  .banner__fila { flex-direction: column; }
+  .banner h1 { font-size: 1.6rem; }
+  .banner h2 { font-size: 1.15rem; }
+  .banner__botones { flex-direction: column; width: 100%; }
+  .banner__botones .btn, .requisitos .btn { width: 100%; text-align: center; }
+  .banner__imagen img { height: 13rem; }
+
+  .titulo { font-size: 1.5rem; }
+  .grid-carreras, .grid-beneficios, .contacto { grid-template-columns: 1fr; }
+  .footer__fila { flex-direction: column; text-align: center; }
+}
