@@ -1,7 +1,78 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Centro Médico Juli, proyecto académico de atención ambulatoria."><title>Inicio | Centro Médico Juli</title><link rel="stylesheet" href="css/estilos.css"><script src="js/app.js" defer></script></head>
-<body><a class="skip" href="#contenido">Ir al contenido</a><header class="top"><div class="container navbar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">+</span><span>Centro Médico <strong>Juli</strong><small>ATENCIÓN AMBULATORIA</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button><nav id="menu" aria-label="Navegación principal"><a href="index.html" class="active" aria-current="page">Inicio</a><a href="nosotros.html">Nosotros</a><a href="servicios.html">Especialidades</a><a href="profesionales.html">Profesionales</a><a href="contacto.html">Contacto</a><a class="btn nav-cta" href="citas.html">Solicitar cita <span aria-hidden="true">↗</span></a></nav></div></header><main id="contenido"><section class="hero"><div class="container hero-grid"><div class="hero-copy"><span class="eyebrow"><span class="dot"></span> Bienestar cerca de ti · Juli, Puno</span><h1>Tu salud, nuestra <em>prioridad.</em></h1><p>Una atención ambulatoria organizada, cercana y pensada para toda la familia. Conoce nuestras especialidades y solicita una cita en línea.</p><div class="actions"><a class="btn" href="citas.html">Solicitar una cita →</a><a class="btn outline" href="servicios.html">Ver especialidades</a></div><div class="hero-note">Lunes a viernes · Atención por horarios</div></div><div class="hero-picture"><img src="img/atencion.jpg" alt="Ilustración de atención en un consultorio médico" width="900" height="600"><div class="picture-label"><span class="icon mini">✚</span><div><strong>Atención ambulatoria</strong><small>Centro Médico Juli</small></div></div></div></div></section>
-<section class="container quick"><article><span class="icon">◷</span><div><h3>Horarios</h3><p>08:00–12:00 y 14:00–18:00</p></div></article><article><span class="icon">✚</span><div><h3>4 especialidades</h3><p>Conoce el equipo de atención</p></div></article><article><span class="icon">✓</span><div><h3>Citas en línea</h3><p>Selecciona un horario disponible</p></div></article></section>
-<section class="section container"><div class="section-head"><div><h2>Especialidades médicas</h2><p>Conoce los servicios de nuestro centro.</p></div><a class="text-link" href="servicios.html">Todos los servicios →</a></div><div class="grid four"><article class="card service"><div class="icon" aria-hidden="true">✚</div><h3>Medicina general</h3><p>Controles de salud, orientación y atención ambulatoria.</p><a class="text-link" href="citas.html">Solicitar cita →</a></article><article class="card service"><div class="icon" aria-hidden="true">♡</div><h3>Pediatría</h3><p>Atención integral para niños y adolescentes.</p><a class="text-link" href="citas.html">Solicitar cita →</a></article><article class="card service"><div class="icon" aria-hidden="true">◇</div><h3>Odontología</h3><p>Evaluación y cuidado preventivo de la salud bucal.</p><a class="text-link" href="citas.html">Solicitar cita →</a></article><article class="card service"><div class="icon" aria-hidden="true">✿</div><h3>Nutrición</h3><p>Orientación alimentaria y hábitos saludables.</p><a class="text-link" href="citas.html">Solicitar cita →</a></article></div></section>
-<section class="section alt"><div class="container split"><div><h2>Un equipo que te acompaña</h2><p>Consulta los perfiles y horarios de atención de nuestros profesionales.</p><a class="btn outline" href="profesionales.html">Conocer al equipo</a></div><div class="steps"><article><span>1</span> Elige una especialidad</article><article><span>2</span> Selecciona fecha y hora</article><article><span>3</span> Recibe un código de solicitud</article></div></div></section></main>
-<footer><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">+</span><span>Centro Médico <strong>Juli</strong></span></a><p>Proyecto académico de desarrollo web. Institución y datos de ejemplo.</p></div><div><h3>Explora</h3><a href="servicios.html">Especialidades</a><a href="profesionales.html">Profesionales</a><a href="citas.html">Solicitar cita</a></div><div><h3>Atención</h3><p>Lunes a viernes<br>08:00 a 12:00 · 14:00 a 18:00</p><a href="contacto.html">Escríbenos</a></div></div><div class="container footer-bottom">© 2026 Centro Médico Juli · Demostración académica, no servicio médico real.</div></footer></body></html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+    <h1>registro usuario</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>informacion personal</legend>
+            <label for="nombre">nombre</label>
+            <input type="text" id="apellido" name="nombre" required><br><br>
+
+            <label for="apellido">apellido:</label>
+            <input type="text" id="apellido" name="apellido" required><br><br>
+
+            <label for="fechanacimiento">fechanacimiento:</label>
+
+            <input type="date" id="fechanacimiento" name="fechanacimiento" required><br><br>
+
+            <legend>genero</legend>
+            <input type="radio" id="masculino" name="genero" values="masculino" required>
+            <label for="masculino">masculino</label>
+
+            <input type="radio" id="femenino" name="genero" value="femenino" >
+            <label for="femenino" >femenino:</label>
+            <input type="radio" id="otro" name="genero" value="otro">
+            <label for="otro">otro</label> <br><br>
+
+        </fieldset>
+        <fieldset>
+            <legend>informacion de contactos</legend>
+            <label for="email" >correo electronico:</label>
+            <input type="email" id="email" name="email"required> <br><br>
+
+            <label for="telefono" >numero de telefono</label>
+            <input type="tel" id="telefono" name="telefono" required> <br><br>
+
+            <label for="direccion">direccion:</label> <br>
+            <textarea  id="direccion" name="direccion" rows="4" cols="50"></textarea> <br> <br>
+
+
+        </fieldset>
+        
+        <fieldset>
+            <legend>informacion de cuenta:</legend>
+            <label for="usuario">nombre de usuario:</label>
+            <input type="text" id="usuario" name="usuario" required> <br><br>
+             <label for="contraseña">contraseña:</label>
+             <input type="password" id="contraseña" name="confirmar contraseña" required> <br><br>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>preferencias</legend>
+            <label for="colorfaborito" >seleccionar un color </label>
+            <select name="colorfaborito" id="colorfaborito">
+            <option value="rojo">rojo</option>
+            <option value="azul">azul</option>
+            <option value="verde">verde</option>
+            <option value="amarrillo">amarrillo</option>
+        </select><br><br>
+        <input type="checkbox" id="aceptarterminos" name="aceptarterminos" required>
+        <label for="aceptarterminos" >aceptar terminos y condiciones</label> <br> <br>
+
+
+        </fieldset>
+        
+        <input type="submit" value="registrarse">
+
+
+
+    </form>
+</body>
+<footer>creado por apsTi-IV</footer>
+</html>
