@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendiendo HTML5</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Bienvenidos a HTML5</h1>
+        <p>Aprendiendo estructura y semántica web</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a> |
+        <a href="#contenido">Contenido</a> |
+        <a href="#listas">Listas</a> |
+        <a href="#tabla">Tabla</a> |
+        <a href="#formulario">Formulario</a>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+            <h2>¿Qué es HTML5?</h2>
+            <p>
+                HTML5 es un lenguaje de marcado utilizado
+                para crear páginas web.
+            </p>
+
+            <img src="imagen.jpg"
+                 alt="Imagen de ejemplo"
+                 width="300">
+        </section>
+
+        <section id="contenido">
+            <h2>Elementos semánticos</h2>
+
+            <article>
+                <h3>Importancia de HTML5</h3>
+                <p>
+                    HTML5 permite organizar la información
+                    mediante etiquetas semánticas.
+                </p>
+            </article>
+
+            <article>
+                <h3>Etiquetas principales</h3>
+                <p>
+                    Header, nav, main, section, article,
+                    aside y footer.
+                </p>
+            </article>
+        </section>
+
+        <section id="listas">
+            <h2>Listas en HTML5</h2>
+
+            <h3>Lista ordenada</h3>
+            <ol>
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ol>
+
+            <h3>Lista desordenada</h3>
+            <ul>
+                <li>Computadora</li>
+                <li>Teclado</li>
+                <li>Mouse</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Enlaces</h2>
+            <a href="https://www.google.com" target="_blank">
+                Visitar Google
+            </a>
+        </section>
+
+        <section>
+            <h2>Contenido multimedia</h2>
+
+            <h3>Video</h3>
+            <video width="400" controls>
+                <source src="video.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Tu navegador no soporta audio.
+            </audio>
+        </section>
+
+        <section id="tabla">
+            <h2>Tabla de información</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>N°</th>
+                        <th>Nombre</th>
+                        <th>Edad</th>
+                        <th>Curso</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Juan</td>
+                        <td>20</td>
+                        <td>HTML5</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>María</td>
+                        <td>22</td>
+                        <td>CSS</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Pedro</td>
+                        <td>21</td>
+                        <td>JavaScript</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="formulario">
+            <h2>Formulario de registro</h2>
+
+            <form>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre"
+                       placeholder="Ingrese su nombre" required>
+
+                <br><br>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo"
+                       placeholder="Ingrese su correo" required>
+
+                <br><br>
+
+                <label for="fecha">Fecha de nacimiento:</label>
+                <input type="date" id="fecha">
+
+                <br><br>
+
+                <label for="genero">Género:</label>
+                <select id="genero">
+                    <option>Masculino</option>
+                    <option>Femenino</option>
+                </select>
+
+                <br><br>
+
+                <label for="mensaje">Comentario:</label>
+                <textarea id="mensaje"></textarea>
+
+                <br><br>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpiar</button>
+            </form>
+        </section>
+
+        <aside>
+            <h2>Información adicional</h2>
+            <p>HTML5 permite crear páginas web organizadas.</p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>Práctica de HTML5 - 2026</p>
+        <p>Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
